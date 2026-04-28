@@ -1,0 +1,16 @@
+{
+  "name": "hermes-web-server",
+  "version": "1.0.0",
+  "description": "A simple public-accessible web server for HermesAPP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["web-server", "express", "hermes"],
+  "author": "fredyfei",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
